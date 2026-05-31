@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Lock, LogOut, Trash2, Search, Filter, MessageSquare, Phone, Mail, Calendar, Eye, X } from 'lucide-react';
+import { API_BASE_URL } from '../config';
 
 const AdminInbox = () => {
   const [passcode, setPasscode] = useState('');
@@ -23,7 +24,7 @@ const AdminInbox = () => {
   const fetchMessages = async (code) => {
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:5000/api/contact', {
+      const response = await fetch(`${API_BASE_URL}/api/contact`, {
         headers: {
           'x-admin-passcode': code
         }
@@ -68,7 +69,7 @@ const AdminInbox = () => {
     
     const activeCode = sessionStorage.getItem('admin_token');
     try {
-      const response = await fetch(`http://localhost:5000/api/contact/${id}`, {
+      const response = await fetch(`${API_BASE_URL}/api/contact/${id}`, {
         method: 'DELETE',
         headers: {
           'x-admin-passcode': activeCode

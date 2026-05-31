@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Calendar, Clock, ArrowRight } from 'lucide-react';
+import { API_BASE_URL } from '../config';
 
 const Blog = () => {
   const [blogs, setBlogs] = useState([
@@ -33,7 +34,7 @@ const Blog = () => {
     // Fetch dynamic blog posts from MERN server
     const fetchBlogs = async () => {
       try {
-        const response = await fetch('http://localhost:5000/api/blog');
+        const response = await fetch(`${API_BASE_URL}/api/blog`);
         if (response.ok) {
           const data = await response.json();
           if (data && data.length > 0) {

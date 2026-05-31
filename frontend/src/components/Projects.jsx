@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ExternalLink, Layers, ArrowRight, Folder } from 'lucide-react';
+import { API_BASE_URL } from '../config';
 
 const Projects = () => {
   const [projects, setProjects] = useState([
@@ -35,7 +36,7 @@ const Projects = () => {
     // Fetch live projects from MERN backend
     const fetchProjects = async () => {
       try {
-        const response = await fetch('http://localhost:5000/api/projects');
+        const response = await fetch(`${API_BASE_URL}/api/projects`);
         if (response.ok) {
           const data = await response.json();
           if (data && data.length > 0) {

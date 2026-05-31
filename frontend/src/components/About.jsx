@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Zap, Monitor, Sparkles, TrendingUp, Laptop, ShieldCheck } from 'lucide-react';
+import { API_BASE_URL } from '../config';
 import maheshImg from '../assets/Mahesh_Sharma.jpeg';
 import kapilImg from '../assets/Kapil_Sharma.jpeg';
 import ganeshImg from '../assets/Ganesh Pandey.png';
@@ -30,7 +31,7 @@ const About = () => {
     // Dynamically fetch team details from MERN server
     const fetchTeam = async () => {
       try {
-        const response = await fetch('http://localhost:5000/api/team');
+        const response = await fetch(`${API_BASE_URL}/api/team`);
         if (response.ok) {
           const data = await response.json();
           if (data && data.length > 0) {

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import * as Icons from 'lucide-react';
 import { ArrowRight, Check } from 'lucide-react';
+import { API_BASE_URL } from '../config';
 
 // Dynamic icon mapper that matches string names stored in MongoDB
 const ServiceIcon = ({ name }) => {
@@ -48,7 +49,7 @@ const Services = () => {
     // Fetch dynamic services list from MERN API
     const fetchServices = async () => {
       try {
-        const response = await fetch('http://localhost:5000/api/services');
+        const response = await fetch(`${API_BASE_URL}/api/services`);
         if (response.ok) {
           const data = await response.json();
           if (data && data.length > 0) {
