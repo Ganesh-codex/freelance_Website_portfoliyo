@@ -1,0 +1,20 @@
+{
+  "name": "ns-technologies-mern",
+  "version": "1.0.0",
+  "description": "Premium MERN Web Agency Portfolio",
+  "main": "server.js",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "install-all": "npm install",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
