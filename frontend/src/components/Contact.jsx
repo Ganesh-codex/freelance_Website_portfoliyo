@@ -183,7 +183,7 @@ const Contact = () => {
 
               <div className="pt-2 border-t border-slate-200/50 dark:border-slate-800">
                 <a
-                  href="https://wa.me/918532983541?text=Hello%20NS%20Technologies%2C%20I%20want%20to%20build%20a%20website..."
+                  href="https://wa.me/918532983541?text=Hello%20GK%20Technologies%2C%20I%20want%20to%20build%20a%20website..."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full flex items-center justify-center gap-3 py-4 rounded-2xl bg-gradient-to-r from-brand-dark via-brand-medium to-brand-light text-white font-bold hover:scale-[1.02] shadow-lg transition-all duration-300"
