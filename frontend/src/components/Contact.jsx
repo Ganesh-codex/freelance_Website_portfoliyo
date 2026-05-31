@@ -69,8 +69,8 @@ const Contact = () => {
     {
       icon: <Mail size={24} className="text-brand-medium dark:text-brand-light" />,
       label: 'Email Us',
-      value: 'nstechnologies@gmail.com',
-      href: 'mailto:nstechnologies@gmail.com'
+      value: 'gktechnologies070@gmail.com',
+      href: 'mailto:gktechnologies070@gmail.com'
     },
     {
       icon: <Phone size={24} className="text-brand-medium dark:text-brand-light" />,

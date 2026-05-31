@@ -54,11 +54,11 @@ function AppContent() {
             <div className="space-y-4">
               <div className="flex items-center gap-3">
                 <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-[#093C5D] via-[#3B7597] to-[#5DF8D8] flex items-center justify-center text-white font-bold text-base shadow-md">
-                  NS
+                  GK
                 </div>
                 <div>
                   <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-                    NS Technologies
+                    GK Technologies
                   </h2>
                   <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium">
                     Modern Web Agency
@@ -144,8 +144,8 @@ function AppContent() {
               <div className="text-sm font-medium space-y-3">
                 <div>
                   <span className="block text-xs font-bold text-slate-400 uppercase tracking-wider">Email</span>
-                  <a href="mailto:nstechnologies@gmail.com" className="text-slate-600 dark:text-slate-300 hover:text-brand-medium break-all">
-                    nstechnologies@gmail.com
+                  <a href="mailto:gktechnologies070@gmail.com" className="text-slate-600 dark:text-slate-300 hover:text-brand-medium break-all">
+                    gktechnologies070@gmail.com
                   </a>
                 </div>
                 <div>
@@ -168,7 +168,7 @@ function AppContent() {
           {/* Bottom Copyright & Scroll to Top */}
           <div className="mt-12 pt-6 border-t border-slate-200 dark:border-slate-900 flex flex-col md:flex-row items-center justify-between gap-5">
             <p className="text-xs text-slate-500 dark:text-slate-400 text-center md:text-left">
-              © {new Date().getFullYear()} NS Technologies. All Rights Reserved.
+              © {new Date().getFullYear()} GK Technologies. All Rights Reserved.
             </p>
 
             <button

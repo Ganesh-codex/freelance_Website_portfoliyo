@@ -79,7 +79,7 @@ const About = () => {
         {/* Intro Section */}
         <div className="text-center max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-2 px-4 py-2 mb-5 rounded-full bg-brand-light/20 dark:bg-brand-light/10 border border-brand-light/30 text-brand-dark dark:text-brand-light text-sm font-semibold">
-            ✨ About NS Technologies
+            ✨ About GK Technologies
           </div>
 
           <h2 className="text-4xl sm:text-5xl font-extrabold leading-tight text-slate-900 dark:text-white">
@@ -90,7 +90,7 @@ const About = () => {
           </h2>
 
           <p className="mt-6 text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300">
-            NS Solutions is a modern web development agency founded by two passionate developers focused on building responsive, high-performance, and user-friendly digital solutions for startups and growing businesses.
+            GK Solutions is a modern web development agency founded by two passionate developers focused on building responsive, high-performance, and user-friendly digital solutions for startups and growing businesses.
           </p>
         </div>
 
@@ -123,7 +123,7 @@ const About = () => {
             <h2 className="text-4xl font-extrabold text-slate-900 dark:text-white">
               The Creative Minds Behind{' '}
               <span className="block mt-2 bg-gradient-to-r from-brand-dark via-brand-medium to-brand-light bg-clip-text text-transparent dark:from-brand-light dark:to-white">
-                NS Technologies
+                GK Technologies
               </span>
             </h2>
           </div>

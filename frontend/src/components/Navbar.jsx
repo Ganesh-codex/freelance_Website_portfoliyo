@@ -41,11 +41,11 @@ const Navbar = ({ currentTab, setCurrentTab }) => {
           className="flex items-center gap-3 cursor-pointer group"
         >
           <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#093C5D] via-[#3B7597] to-[#5DF8D8] flex items-center justify-center text-white font-bold text-lg shadow-lg group-hover:scale-105 transition-all duration-300">
-            NS
+            GK
           </div>
           <div>
             <h1 className="text-xl font-bold text-slate-900 dark:text-white group-hover:text-brand-medium dark:group-hover:text-brand-light transition-all">
-              NS Technologies
+              GK Technologies
             </h1>
             <p className="text-[10px] text-slate-500 dark:text-slate-400 font-medium tracking-wider -mt-1 uppercase">
               Modern Web Agency

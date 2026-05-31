@@ -1,7 +1,7 @@
 {
-  "name": "ns-technologies-backend",
+  "name": "gk-technologies-backend",
   "version": "1.0.0",
-  "description": "Backend API for NS Technologies MERN application",
+  "description": "Backend API for GK Technologies MERN application",
   "main": "server.js",
   "type": "module",
   "scripts": {

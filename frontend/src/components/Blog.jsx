@@ -70,7 +70,7 @@ const Blog = () => {
           </h2>
 
           <p className="mt-6 text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300">
-            Explore modern web development, React, UI/UX, and digital business insights from NS Technologies.
+            Explore modern web development, React, UI/UX, and digital business insights from GK Technologies.
           </p>
         </div>
 

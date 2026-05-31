@@ -150,7 +150,7 @@ const Services = () => {
               Ready To Build Your Next Project?
             </h3>
             <p className="mt-4 max-w-2xl mx-auto text-slate-600 dark:text-slate-300">
-              Let’s create a modern and powerful digital experience for your business with NS Technologies Solutions.
+              Let’s create a modern and powerful digital experience for your business with GK Technologies Solutions.
             </p>
             <a
               href="#contact"
